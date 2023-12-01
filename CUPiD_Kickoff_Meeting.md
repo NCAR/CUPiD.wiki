@@ -1,1 +1,1 @@
-Welcome to CUPiD Meeting Notes!
+Welcome to CUPiD Kickoff Meeting Notes!
