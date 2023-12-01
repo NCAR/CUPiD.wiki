@@ -1,1 +1,3 @@
-Welcome to the CESM3_Diagnostics wiki!
+Welcome to the CUPiD wiki!
+
+See the sidebar for links to pages.
