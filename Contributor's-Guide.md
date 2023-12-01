@@ -1,1 +1,13 @@
-Welcome to the CESM3_Diagnostics Contributor's Guide!
+Welcome to the CUPiD Contributor's Guide!
+
+In order to contribute, we recommend that you get started with these steps:
+
+0. Open an issue prior to development
+1. Set up git
+2. Create a fork
+3. Check out a new branch
+4. Merge in recent changes from master
+5. Submit a Pull Request
+6. Await review
+7. Update PR with any requested changes
+8. Repository admins will merge the PR
