@@ -1,6 +1,6 @@
-Welcome to the CUPiD wiki!
+Welcome to the CUPiD (CESM Unified Postprocessing and Diagnostics) wiki!
 
-See the sidebar for links to pages.
+See the sidebar for links to pages. Below are some relevant resources for project organization.
 
 Group Communication:
 * [Zulip: #CESM-diagnostics](https://zulip2.cloud.ucar.edu/#narrow/stream/63-CESM-diagnostics): use for discussion on code details
