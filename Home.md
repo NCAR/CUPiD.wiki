@@ -7,7 +7,7 @@
 #### Group Communication:
 * [Zulip: #CESM-diagnostics](https://zulip2.cloud.ucar.edu/#narrow/stream/63-CESM-diagnostics): use for discussion on code details
 * [Google Group]: Use for larger announcements and calendar invites
-* Meetings: Biweekly, Wednesday at 3pm
+* [Meetings]: Biweekly, Wednesday at 3pm
 
 #### Group resources:
 * [Google Drive](https://drive.google.com/drive/folders/0AMkytW_FEklkUk9PVA)
