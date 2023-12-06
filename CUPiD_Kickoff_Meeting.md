@@ -4,19 +4,19 @@ Welcome to CUPiD Kickoff Meeting Notes!
 
 ## December 6, 2023
 
-Who's in the room? 
+### Who's in the room? 
 * All the CGD sections, CESM, ESDS, ESMF, GeoCAT
 
-Vision
+### Vision
 * Unified CESM diagnostics!
 
-Goal #1: Bare-bones deployment
+### Goal #1: Bare-bones deployment
 * Minimal diagnostics generation for CESM3 development
 * Diagnostics output from all working groups
 * Feature-complete API: run inside CIME and outside CESM
 * Feature requests, github issues
 
-Goal #2: CMIP PI run
+### Goal #2: CMIP PI run
 * Port NCL code (GeoCAT)
 * Time series generation
 * Data compression
@@ -24,24 +24,24 @@ Goal #2: CMIP PI run
 * Climatology generation
 * Extensibility: Include outside packages
 
-Goal #3: CMIP DECK experiments
+### Goal #3: CMIP DECK experiments
 * CESM3 paper for PI control: publication quality figures, turns into paper introducing CESM 3 (PI control + historical)
 * Diagnostics for model forcing
 
-Goal #4: High resolution / ensemble support
+### Goal #4: High resolution / ensemble support
 * Initialization prediction, large ensembles
 
-Project Organization
+### Project Organization
 * Zulip: #CESM-diagnostics for project discussion
 * Google group: announcements and meeting invites
 * Bi-weekly meetings starting in January 2024
 * Google drive
 * Github repository for code management
-** Examples using NBscuid
-** Projects containing the milestones/goals
-** Issues defining tasks for each project, especially for bare bones deployments
+  * Examples using NBscuid
+  * Projects containing the milestones/goals
+  * Issues defining tasks for each project, especially for bare bones deployments
 
-Demo: NBscuid / ADF merge [Lev]
+### Demo: NBscuid / ADF merge [Lev]
 * NBscuid: infrastructure that's running, engine that runs a collection of notebooks or scripts, inputs being case details, etc.
 * Demo is running ADF and MOM6 diagnostics
 * `config.yml` file: where to get notebooks that are running, and what notebooks to run, Jupyter Book config
@@ -53,7 +53,7 @@ Demo: NBscuid / ADF merge [Lev]
 * what does ADF do? raw HTML
 * Would it be problematic to include all the code used to generate the diagnostics?
 
-Next steps
+### Next steps
 * Component-specific goals for Milestone #1
 * Familiarize code/framework
 * Proposed next meeting: Jan 10 - deep dive into code
@@ -61,12 +61,12 @@ Next steps
 * Each component develops tools in github repo to process output
 * 102 years of coupled model output is available for testing (see slides)
 
-Feedback
+### Feedback
 * Are we missing anything?
 * Does the vision make sense?
 * Does the proposed path to get there make sense?
 
-Discussion
+### Discussion
 * Orhan: unstructured grids component of CESM (CAM), would bring Project Raijin into scope in addition to GeoCAT comp and viz. Project Raijin is a VAST/CISL project dedicated to unstructured grids; Python package UXarray; Orhan, Brian M. are co-PIs
 * Dave L.: Frequently want to compare more than 1 model case (ideally N cases); Jesse: ADF has that functionality
 * Dave B.: What does ADF do already? Timeseries generation is a key piece (compression, simplified output). 
