@@ -5,7 +5,6 @@
 1. Deep-dive into the current code base
 1. Discussion
 
-   * From deep-dive: what code should be moved out of CUPiD?
    * Planned starting point for each component
    * Where do the CESM postprocessing steps (history files -> time series conversion, CMORization, remapping) fit in this framework?
 
