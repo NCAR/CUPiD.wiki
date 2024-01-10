@@ -6,7 +6,7 @@
 1. Discussion
 
    * Planned starting point for each component
-   * Where do the CESM postprocessing steps (history files -> time series conversion, CMORization, remapping) fit in this framework?
+   * How do time series generation, CMORization, & remapping fit in the CUPiD framework?
 
 1. Next event: Collaborative worktime as part of [ESDS Annual Event](https://ncar.github.io/esds/posts/2023/esds-annual-event/)
 
