@@ -53,7 +53,7 @@
   * Need the tooling to be offline for existing datasets
   * Would be nice to fold CMORization under this framework as well, not relying on single person
   * Question: Do you create a timeseries for every variable or just the ones you plot?
-  * Thoughts on a GUI tool? Used something previously in CMIP (CILC or ECflow? General workflow managers). Most cases likely from the command line. Want to make it accessible to many users. During CMIP run cycle, likely more use for workflow managers.
+  * Thoughts on a GUI tool? Used something previously in CMIP (CILC or ecFlow? General workflow managers). Most cases likely from the command line. Want to make it accessible to many users. During CMIP run cycle, likely more use for workflow managers. Sheri M. did some work here.
 
 * Plans for automated testing / CICD for CUPiD? When would this be set up?
   * Setting up github actions makes sense ASAP
@@ -68,3 +68,5 @@
 * Help all the component models get started (see: collaborative work time at ESDS event on 1/18)
 * Figure out what plot types are needed
 * Test ADF timeseries generation for other cases (e.g., high res)
+* Building momentum and excitement for contributing to CUPiD (e.g., getting this to work with a CESM3 test run)
+* Demonstrating the value of this approach through a "dirty plot" and making it work
