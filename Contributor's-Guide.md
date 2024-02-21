@@ -1,6 +1,8 @@
 Welcome to the CUPiD Contributor's Guide!
 
-In order to contribute, we recommend that you get started with these steps:
+If you would like to add a diagnostics notebook, you can follow this [guide to adding diagnostics notebooks](https://ncar.github.io/CUPiD/addingnotebookstocollection.html)
+
+In order to contribute code to this repository, we recommend that you get started with these steps:
 
 0. Open an issue prior to development
 1. Set up git
