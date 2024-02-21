@@ -1,4 +1,4 @@
-## [Meeting topics](https://docs.google.com/spreadsheets/d/1m78ojOnFOxhcDTj1ANCPxhTcpIK9oPmiaXqJ6wvn3Y0/edit#gid=0)
+### See link for suggesting & viewing upcoming [meeting topics](https://docs.google.com/spreadsheets/d/1m78ojOnFOxhcDTj1ANCPxhTcpIK9oPmiaXqJ6wvn3Y0/edit#gid=0)
 
 ## Meeting Notes
 
