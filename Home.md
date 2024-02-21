@@ -10,7 +10,7 @@
 * [Meetings]: Biweekly, Wednesday at 3pm
 
 #### Group resources:
-* [Google Drive](https://drive.google.com/drive/folders/0AMkytW_FEklkUk9PVA)
+* [Google Drive](https://drive.google.com/drive/folders/1U8D_SmhBIayfV4jrpwpaHwtXevu-1qPa)
 
 #### Support:
 * [GitHub Issues](https://github.com/NCAR/CUPiD/issues)
