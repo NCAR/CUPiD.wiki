@@ -2,6 +2,7 @@
 
 ## Meeting Notes
 
+* [2024-05-15](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9005%E2%80%9015)
 * [2024-05-01: CMIP7 Workflow + CMORization](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9005%E2%80%9001)
 * [2024-04-17](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9004%E2%80%9017)
 * [2024-04-03](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9004%E2%80%9003)
