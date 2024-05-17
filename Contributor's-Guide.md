@@ -9,9 +9,11 @@ In order to contribute code to this repository, we recommend that you get starte
 2. Create a fork
 3. Check out a new branch
 4. Make your edits
-5. Run `pre-commit run` locally to ensure that your code is properly formatted
+5. Run `pre-commit run --all-files` locally to ensure that your code is properly formatted*
 6. Merge in recent changes from master
 7. Submit a Pull Request
 8. Await review
 9. Update PR with any requested changes
 10. Repository admins will merge the PR
+
+\* Better yet, running `pre-commit install` will configure `git` to automatically run the `pre-commit` checks when you try to  commit changes; the commit will only proceed if all the checks pass
