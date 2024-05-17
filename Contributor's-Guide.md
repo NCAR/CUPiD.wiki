@@ -8,8 +8,10 @@ In order to contribute code to this repository, we recommend that you get starte
 1. Set up git
 2. Create a fork
 3. Check out a new branch
-4. Merge in recent changes from master
-5. Submit a Pull Request
-6. Await review
-7. Update PR with any requested changes
-8. Repository admins will merge the PR
+4. Make your edits
+5. Run `pre-commit run` locally to ensure that your code is properly formatted
+6. Merge in recent changes from master
+7. Submit a Pull Request
+8. Await review
+9. Update PR with any requested changes
+10. Repository admins will merge the PR
