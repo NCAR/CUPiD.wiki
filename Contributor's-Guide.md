@@ -15,5 +15,6 @@ In order to contribute code to this repository, we recommend that you get starte
 8. Await review
 9. Update PR with any requested changes
 10. Repository admins will merge the PR
+11. Add your name to our `contributors.md` file to make sure we recognize your contributions!
 
 \* Better yet, running `pre-commit install` will configure `git` to automatically run the `pre-commit` checks when you try to  commit changes; the commit will only proceed if all the checks pass
