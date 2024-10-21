@@ -11,6 +11,7 @@
 
 #### Group resources:
 * [Google Drive](https://drive.google.com/drive/folders/1U8D_SmhBIayfV4jrpwpaHwtXevu-1qPa)
+* [Documentation](https://ncar.github.io/CUPiD/) (includes Contributor's Guide, Adding Notebooks Guide, etc)
 
 #### Support:
 * [GitHub Issues](https://github.com/NCAR/CUPiD/issues)
