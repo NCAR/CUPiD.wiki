@@ -2,6 +2,8 @@
 
 ## Meeting Notes
 
+* [2024-10-23](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9010%E2%80%9023)
+* [2024-10-10](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9010%E2%80%9010)
 * [2024-09-26](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9009%E2%80%9026)
 * [2024-09-12](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9009%E2%80%9012)
 * [2024-08-15](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9008%E2%80%9015)
