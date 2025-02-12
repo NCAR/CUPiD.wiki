@@ -2,6 +2,7 @@
 
 ## Meeting Notes
 
+* [2025-01-22](https://github.com/NCAR/CUPiD/wiki/2025%E2%80%9001%E2%80%9022)
 * [2025-01-07 (CESM Project)](https://github.com/NCAR/CUPiD/wiki/2025%E2%80%9001%E2%80%9007-(CESM-Project-Meeting))
 * [2024-12-04](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9012%E2%80%9004)
 * [2024-11-20](https://github.com/NCAR/CUPiD/wiki/2024%E2%80%9011%E2%80%9020)
